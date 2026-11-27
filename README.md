@@ -1,16 +1,48 @@
-## Hi there 👋
 
-<!--
-**Nikhil-hub-star/Nikhil-hub-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nikhil Sharma 👋
 
-Here are some ideas to get you started:
+### Aspiring Full Stack Developer | Python & Django Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Kolkata, West Bengal, India
+
+## About Me
+- 🎓 BCA Graduate from Seacom Management College.
+- 💻 Interested in Full Stack Development.
+- 🐍 Learning Full Stack Python Development at Q Spiders.
+- 🚀 Building projects using Python, Django, React and JavaScript.
+- 🎯 Career Goal: Full Stack Developer.
+
+## Technical Skills
+
+- **Languages:** Python, JavaScript, C++, PHP, SQL
+- **Frontend:** HTML, CSS, React
+- **Backend:** Python, Django, Node.js (Basic)
+- **Databases:** MySQL, MongoDB
+- **Concepts:** REST APIs, CRUD, SDLC, Agile Basics
+- **Tools:** Git, GitHub, VS Code
+
+## Featured Projects
+
+### Fit Club – Gym Management System
+- Gym membership management system.
+- User authentication and health data management.
+- Technologies: HTML, CSS, JavaScript, Node.js, MongoDB.
+
+### HospiCure – Health & Care Platform
+- Healthcare platform for appointments and hospital comparison.
+- Multilingual support.
+- Technologies: HTML, CSS, JavaScript, Python, SQL.
+
+## Education
+**Bachelor of Computer Applications (BCA)**  
+Seacom Management College | 2022–2025
+
+## Certification & Achievements
+- Python Programming and Mobile Technology Certification.
+- First and Third positions in coding competitions.
+
+## Connect With Me
+
+- **GitHub:** https://github.com/Nikhil-hub-star
+- **LinkedIn:** https://linkedin.com/in/nikhil-sharma
+- **Email:** nikhilsharma3612@gmail.com

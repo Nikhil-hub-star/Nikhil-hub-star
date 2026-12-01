@@ -44,5 +44,5 @@ Seacom Management College | 2022–2025
 ## Connect With Me
 
 - **GitHub:** https://github.com/Nikhil-hub-star
-- **LinkedIn:** https://linkedin.com/in/nikhil-sharma
+- **LinkedIn:** https://www.linkedin.com/in/nikhil-sharma-1b232b336/
 - **Email:** nikhilsharma3612@gmail.com
